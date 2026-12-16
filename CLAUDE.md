@@ -20,6 +20,12 @@
 - 老屋 x −3.5～3.5；一樓正面 z −1.8；二樓地板 3.4、屋簷 6.6
 - 屋內後牆 z −7.77；圓拱門隔牆 z −4.35；擺鐘 x 1.1、y 2.25
 
+## 介面設計（2026-12-16 調整）
+- 顏色、字級都用 `:root` 變數：`--door` 主要按鈕、`--gold` 只用在圖示和刻度（文字改用 `--gold-ink`）、`--cobalt` 藍色時刻、`--rouge` 危險操作、`--paper` 畫板
+- 字級只用 `--fs-xs/sm/md/lg/xl/2xl`（12／14／16／20／24／36）；可點的東西至少 `--tap`（44px）
+- 寬度 ≥900px 時場景按鈕在右下角直排；較窄時維持在時間列上方
+- 舊版備份：git 標籤 `v2-before-ui`、`backup/index-v2-before-ui.html`
+
 ## 注意
 - 用 r128 是因為 cdnjs 新版沒有 UMD 檔；要換新版需改成 ES module（importmap）
 - Claude 的 Artifact 會擋外部連線（cdnjs 例外）
